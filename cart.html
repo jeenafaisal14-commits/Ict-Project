@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Cart - The Gift Corner</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #faf7ff;
+            color: #45334f;
+        }
+
+        .top-bar {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #eee4fa, #faf7ff);
+            text-align: center;
+            padding: 42px 15px 35px;
+        }
+
+        header h1 {
+            color: #39264f;
+            font-size: 38px;
+            margin: 0 0 12px;
+        }
+
+        header p {
+            color: #725b80;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background: #563c6b;
+            padding: 17px 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 13px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e9cf9d;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 50px 22px;
+        }
+
+        .section-tag {
+            color: #b18c53;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .container h2 {
+            color: #39264f;
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .cart-box {
+            background: white;
+            padding: 20px;
+            margin: 18px 0;
+            border-radius: 15px;
+            border: 1px solid #eadff1;
+            box-shadow: 0 8px 25px rgba(57, 38, 79, 0.08);
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .cart-item img {
+            width: 125px;
+            height: 125px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #eee4fa;
+        }
+
+        .item-details {
+            flex: 1;
+        }
+
+        .item-details h3 {
+            color: #563c6b;
+            font-size: 21px;
+            margin: 0 0 12px;
+        }
+
+        .item-details p {
+            color: #786b80;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        button {
+            background: #563c6b;
+            color: white;
+            border: 1px solid #563c6b;
+            padding: 11px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d1b57f;
+            border-color: #d1b57f;
+            color: #39264f;
+        }
+
+        .remove-btn {
+            background: #eee4fa;
+            color: #563c6b;
+            border: 1px solid #d9c7e8;
+            padding: 9px 17px;
+        }
+
+        .remove-btn:hover {
+            background: #563c6b;
+            border-color: #563c6b;
+            color: white;
+        }
+
+        .total-box {
+            background: linear-gradient(135deg, #eee4fa, #f8effb);
+            border: 1px solid #e2d4ed;
+            border-radius: 15px;
+            padding: 28px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .total {
+            font-size: 25px;
+            color: #39264f;
+            font-weight: bold;
+            margin: 0 0 20px;
+        }
+
+        .empty-message {
+            background: white;
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 15px;
+            color: #725b80;
+            border: 1px solid #eadff1;
+            box-shadow: 0 8px 25px rgba(57, 38, 79, 0.08);
+            line-height: 1.8;
+        }
+
+        .shopping-links {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .shopping-links a {
+            display: inline-block;
+            color: #563c6b;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 10px 15px;
+            transition: 0.3s;
+        }
+
+        .shopping-links a:hover {
+            color: #b18c53;
+        }
+
+        footer {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 23px;
+            margin-top: 35px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                padding: 35px 15px;
+            }
+
+            .container h2 {
+                font-size: 25px;
+            }
+
+            .cart-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cart-item img {
+                width: 160px;
+                height: 150px;
+            }
+
+            .item-details {
+                width: 100%;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES
+    </div>
+
+    <header>
+        <h1>My Shopping Cart</h1>
+        <p>Your Favourite Gifts, All in One Place</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="birthday.html">Birthday Gifts</a>
+        <a href="categories.html">Categories</a>
+        <a href="offers.html">Offers</a>
+        <a href="cart.html">🛒 My Cart</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <p class="section-tag">YOUR SPECIAL SELECTION</p>
+
+        <h2>Your Selected Gifts</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="total-box">
+
+            <p class="total" id="total">Total: Rs. 0</p>
+
+            <button onclick="clearCart()">
+                Clear Cart
+            </button>
+
+        </div>
+
+        <div class="shopping-links">
+            <a href="birthday.html">← Continue Shopping</a>
+            <a href="index.html">← Back to Home</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 The Gift Corner | All Rights Reserved</p>
+    </footer>
+
+    
+
+</body>
+</html>

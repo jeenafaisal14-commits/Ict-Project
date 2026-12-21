@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | The Gift Corner</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #faf7ff;
+    color: #45334f;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: #39264f;
+    color: #f4dfb8;
+    text-align: center;
+    padding: 11px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #eee4fa, #faf4ff, #e5d8f4);
+    text-align: center;
+    padding: 38px 15px;
+    border-bottom: 2px solid #d1b57f;
+}
+
+header h1 {
+    color: #68447e;
+    font-size: 39px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #9273a1;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-top: 13px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #563c6b;
+    text-align: center;
+    padding: 17px 10px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 7px 13px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f1d39e;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #e9dcf4, #f8effb);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero .small-title {
+    color: #a182ad;
+    letter-spacing: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.hero h2 {
+    color: #634276;
+    font-size: 43px;
+    margin-bottom: 17px;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: auto;
+    color: #715f7a;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* DECORATION */
+
+.decoration {
+    text-align: center;
+    color: #ad8bc0;
+    font-size: 27px;
+    padding: 25px 10px;
+}
+
+/* ABOUT CARDS */
+
+.container {
+    padding: 25px 20px 65px;
+    text-align: center;
+}
+
+.section-heading {
+    color: #aa8a62;
+    font-family: Arial, sans-serif;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.container > h2 {
+    color: #654477;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: white;
+    padding: 32px;
+    margin: 23px auto;
+    max-width: 790px;
+    border: 1px solid #e6d9ed;
+    border-left: 5px solid #a17bb6;
+    box-shadow: 0 8px 25px rgba(83, 55, 105, 0.09);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(83, 55, 105, 0.15);
+}
+
+.card .icon {
+    font-size: 32px;
+    margin-bottom: 14px;
+}
+
+.card h2 {
+    color: #75518a;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #74687a;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* CLOSING MESSAGE */
+
+.closing {
+    background: linear-gradient(120deg, #654477, #8c6ca0);
+    color: white;
+    text-align: center;
+    padding: 48px 20px;
+}
+
+.closing h2 {
+    color: #f5dfb3;
+    font-size: 30px;
+    margin-bottom: 14px;
+}
+
+.closing p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #39264f;
+    color: #f4eaf9;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    color: #e9cf9d;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-line {
+    height: 1px;
+    max-width: 200px;
+    background: #9a80a7;
+    margin: 18px auto;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .container > h2 {
+        font-size: 28px;
+    }
+
+    .card {
+        padding: 23px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    ✧ THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES ✧
+</div>
+
+<header>
+    <h1>About The Gift Corner</h1>
+    <p>MORE THAN GIFTS — WE CREATE MEMORIES</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="birthday.html">BIRTHDAY GIFTS</a>
+    <a href="categories.html">CATEGORIES</a>
+    <a href="offers.html">OFFERS</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<section class="hero">
+    <div class="small-title">OUR STORY • OUR PASSION</div>
+
+    <h2>A Little About Us</h2>
+
+    <p>
+        Every beautiful gift tells a story.
+        At The Gift Corner, we believe that even the smallest
+        surprise can create the biggest smile.
+        Discover our passion for thoughtful gifting and
+        making every celebration unforgettable.
+    </p>
+</section>
+
+<div class="decoration">
+    ✧ ─────── ❀ ─────── ✧
+</div>
+
+<section class="container">
+
+    <div class="section-heading">GET TO KNOW US</div>
+
+    <h2>What Makes Us Special?</h2>
+
+    <div class="card">
+        <div class="icon">🎀</div>
+
+        <h2>Who We Are</h2>
+
+        <p>
+            Welcome to The Gift Corner!
+            We are an online gift shop created
+            to make your special moments memorable.
+            We offer beautiful gifts for friends
+            and family.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="icon">💜</div>
+
+        <h2>Our Mission</h2>
+
+        <p>
+            Our mission is to spread happiness
+            through thoughtful and beautiful gifts.
+            We believe every gift carries a special
+            message of love and care.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="icon">✨</div>
+
+        <h2>Why Choose Us?</h2>
+
+        <p>
+            Beautiful gift ideas, different categories,
+            attractive designs and special offers
+            make The Gift Corner a lovely place
+            to explore gifts.
+        </p>
+    </div>
+
+</section>
+
+<section class="closing">
+    <h2>Make Someone's Day Special!</h2>
+
+    <p>
+        A thoughtful gift can turn an ordinary day
+        into a beautiful memory.
+        Thank you for being part of our story.
+    </p>
+</section>
+
+<footer>
+    <h3>The Gift Corner</h3>
+
+    <p>Thoughtful Gifts • Beautiful Memories</p>
+
+    <div class="footer-line"></div>
+
+    <p>© 2026 The Gift Corner | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

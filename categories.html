@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gift Categories - The Gift Corner</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #faf7ff;
+            color: #45334f;
+        }
+
+        .top-bar {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #eee4fa, #faf7ff);
+            text-align: center;
+            padding: 42px 15px 35px;
+        }
+
+        header h1 {
+            color: #39264f;
+            font-size: 38px;
+            margin: 0 0 12px;
+        }
+
+        header p {
+            color: #725b80;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background: #563c6b;
+            padding: 17px 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 13px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e9cf9d;
+        }
+
+        .container {
+            padding: 55px 25px;
+            text-align: center;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .section-tag {
+            color: #b18c53;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+            margin-bottom: 12px;
+        }
+
+        .container h2 {
+            color: #39264f;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            color: #786b80;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 28px;
+        }
+
+        .card {
+            background: white;
+            padding: 14px 14px 24px;
+            border-radius: 15px;
+            border: 1px solid #eadff1;
+            box-shadow: 0 8px 25px rgba(57, 38, 79, 0.09);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 30px rgba(57, 38, 79, 0.16);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #563c6b;
+            font-size: 21px;
+            margin: 20px 0 10px;
+        }
+
+        .card p {
+            color: #786b80;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .card .price {
+            color: #a47b3d;
+            font-size: 19px;
+            font-weight: bold;
+            margin: 17px 0 12px;
+        }
+
+        .card button {
+            background: #563c6b;
+            color: white;
+            border: 1px solid #563c6b;
+            padding: 12px 22px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: #d1b57f;
+            border-color: #d1b57f;
+            color: #39264f;
+        }
+
+        .closing {
+            margin-top: 55px;
+            padding: 35px 20px;
+            background: linear-gradient(135deg, #eee4fa, #f8effb);
+            border-radius: 15px;
+        }
+
+        .closing h2 {
+            color: #39264f;
+            font-size: 27px;
+        }
+
+        .closing p {
+            color: #725b80;
+            font-family: Arial, sans-serif;
+        }
+
+        footer {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 23px;
+            margin-top: 35px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                padding: 35px 16px;
+            }
+
+            .container h2 {
+                font-size: 25px;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES
+    </div>
+
+    <header>
+        <h1>Our Gift Collections</h1>
+        <p>Discover Something Special for Every Occasion</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="birthday.html">Birthday Gifts</a>
+        <a href="categories.html">Categories</a>
+        <a href="offers.html">Offers</a>
+        <a href="cart.html">🛒 My Cart</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <p class="section-tag">EXPLORE OUR COLLECTION</p>
+
+        <h2>Find the Perfect Gift</h2>
+
+        <p class="intro">
+            From elegant flower bouquets to delightful chocolate hampers,
+            explore our beautiful collections and make every moment memorable.
+        </p>
+
+        <div class="categories">
+
+            <div class="card">
+                <img src="images/flower.jpg.jpeg" alt="Pink Rose Bouquet">
+
+                <h3>Flower Bouquets</h3>
+
+                <p>Beautiful flowers to express love and care.</p>
+
+                <p class="price">Rs. 1,800</p>
+
+                <button onclick="addToCart(
+                    'Flower Bouquets',
+                    1800,
+                    'https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500'
+                )">
+                    Add to Cart 🛒
+                </button>
+            </div>
+
+            <div class="card">
+                <div class="gift-card">
+    <img src="images/teddy bear.jpg.jpeg" alt="Teddy Bear">
+    <h3>Teddy Bears</h3>
+    <p>A soft and adorable teddy bear, perfect for making someone smile.</p>
+</div>
+
+                <h3>Teddy Bears</h3>
+
+                <p>Soft and cute gifts for your loved ones.</p>
+
+                <p class="price">Rs. 2,200</p>
+
+                <button onclick="addToCart(
+                    'Teddy Bears',
+                    2200,
+                    'https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=500'
+                )">
+                    Add to Cart 🛒
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="images/chocolate.jpg.jpeg"
+                     alt="Chocolate Hamper">
+
+                <h3>Chocolate Hampers</h3>
+
+                <p>Sweet surprises for every celebration.</p>
+
+                <p class="price">Rs. 2,500</p>
+
+                <button onclick="addToCart(
+                    'Chocolate Hampers',
+                    2500,
+                    'https://images.unsplash.com/photo-1548907040-4d42c2e4a5b4?w=500'
+                )">
+                    Add to Cart 🛒
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500"
+                     alt="Gift Box">
+
+                <h3>Gift Boxes</h3>
+
+                <p>Specially packed gifts for special moments.</p>
+
+                <p class="price">Rs. 2,000</p>
+
+                <button onclick="addToCart(
+                    'Gift Boxes',
+                    2000,
+                    'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500'
+                )">
+                    Add to Cart 🛒
+                </button>
+            </div>
+
+        </div>
+
+        <div class="closing">
+            <h2>A Gift for Every Heart!</h2>
+            <p>Make someone feel special with a thoughtful surprise.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 The Gift Corner | All Rights Reserved</p>
+    </footer>
+
+    
+
+</body>
+</html>

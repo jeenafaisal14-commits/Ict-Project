@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Gift Corner | Luxury Gifts</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #faf7ff;
+    color: #45334f;
+}
+
+/* TOP ANNOUNCEMENT */
+
+.top-bar {
+    background: #39264f;
+    color: #f5e9d2;
+    text-align: center;
+    padding: 11px;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* BRAND HEADER */
+
+.brand {
+    text-align: center;
+    padding: 28px 10px 23px;
+    background: #faf7ff;
+}
+
+.brand h1 {
+    font-size: 39px;
+    color: #563c6b;
+    letter-spacing: 3px;
+}
+
+.brand p {
+    color: #b18e59;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #eee4fa;
+    text-align: center;
+    padding: 17px 8px;
+    border-top: 1px solid #d8c4e8;
+    border-bottom: 1px solid #d8c4e8;
+}
+
+nav a {
+    display: inline-block;
+    color: #563c6b;
+    text-decoration: none;
+    margin: 7px 11px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b18e59;
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 460px;
+    background:
+    linear-gradient(
+        90deg,
+        rgba(57,38,79,0.88),
+        rgba(57,38,79,0.42)
+    ),
+    url("https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1400")
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.hero .small-heading {
+    color: #e9cf9d;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.hero h2 {
+    font-size: 53px;
+    line-height: 1.2;
+    color: #fff9ef;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #f1e8f7;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.shop-button {
+    display: inline-block;
+    background: #d1b57f;
+    color: #39264f;
+    text-decoration: none;
+    padding: 15px 32px;
+    border: 1px solid #f3dfb6;
+    letter-spacing: 2px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background: #fff9ef;
+    transform: translateY(-3px);
+}
+
+/* DECORATIVE DIVIDER */
+
+.divider {
+    text-align: center;
+    color: #b18e59;
+    font-size: 25px;
+    padding: 25px;
+}
+
+/* CATEGORIES */
+
+.categories {
+    text-align: center;
+    padding: 35px 25px 70px;
+    background: #faf7ff;
+}
+
+.section-label {
+    color: #b18e59;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 13px;
+}
+
+.categories h2 {
+    color: #563c6b;
+    font-size: 35px;
+    margin-bottom: 13px;
+}
+
+.section-description {
+    color: #786b80;
+    font-size: 16px;
+    margin-bottom: 42px;
+    line-height: 1.7;
+}
+
+.gift-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 27px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gift-card {
+    background: #ffffff;
+    width: 245px;
+    padding: 12px 12px 24px;
+    border: 1px solid #e5d8f4;
+    box-shadow: 0 8px 25px rgba(65,40,85,0.10);
+    transition: 0.3s;
+}
+
+.gift-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 32px rgba(65,40,85,0.17);
+}
+
+.gift-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    display: block;
+}
+
+.gift-card h3 {
+    color: #563c6b;
+    font-size: 19px;
+    margin: 19px 5px 10px;
+}
+
+.gift-card p {
+    color: #786b80;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+    padding: 0 5px;
+}
+
+/* SPECIAL MESSAGE */
+
+.special-section {
+    background: #eee4fa;
+    text-align: center;
+    padding: 65px 20px;
+    border-top: 1px solid #e1d2ee;
+    border-bottom: 1px solid #e1d2ee;
+}
+
+.special-section h2 {
+    color: #563c6b;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.special-section p {
+    color: #725b80;
+    line-height: 1.9;
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* EXPLORE BUTTON SECTION */
+
+.explore-section {
+    text-align: center;
+    padding: 55px 20px 65px;
+    background: #faf7ff;
+}
+
+.explore-section h2 {
+    color: #563c6b;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.explore-section p {
+    color: #786b80;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.explore-button {
+    display: inline-block;
+    background: #563c6b;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border: 1px solid #d1b57f;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.explore-button:hover {
+    background: #d1b57f;
+    color: #39264f;
+}
+
+/* FOOTER */
+
+footer {
+    background: #39264f;
+    color: #fff9ef;
+    text-align: center;
+    padding: 42px 15px;
+}
+
+footer h2 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #e9cf9d;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 2;
+    color: #e5d8f4;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #e9cf9d;
+    text-decoration: none;
+    margin: 8px 12px;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #725b80;
+    margin-top: 23px;
+    padding-top: 18px;
+    font-size: 12px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+    .brand h1 {
+        font-size: 29px;
+    }
+
+    .hero {
+        min-height: 390px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .categories h2 {
+        font-size: 28px;
+    }
+
+    .gift-card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 12px;
+    }
+
+    .special-section h2 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    ✦  MAKE EVERY MOMENT EXTRA SPECIAL  ✦
+</div>
+
+<header class="brand">
+    <h1>The Gift Corner</h1>
+    <p>THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="birthday.html">BIRTHDAY GIFTS</a>
+    <a href="categories.html">CATEGORIES</a>
+    <a href="offers.html">OFFERS</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="reviews.html">REVIEWS</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="small-heading">
+            A WORLD OF BEAUTIFUL SURPRISES
+        </div>
+
+        <h2>Gifts That Speak<br>From The Heart</h2>
+
+        <p>
+            Celebrate life's beautiful moments with thoughtful gifts,
+            charming surprises and little touches of happiness.
+        </p>
+
+        <a href="#collections" class="shop-button">
+            EXPLORE OUR COLLECTION
+        </a>
+
+    </div>
+</section>
+
+<div class="divider">✧ ─────── ❀ ─────── ✧</div>
+
+<section class="categories" id="collections">
+
+    <div class="section-label">
+        DISCOVER SOMETHING SPECIAL
+    </div>
+
+    <h2>Our Beautiful Collections</h2>
+
+    <p class="section-description">
+        Thoughtfully selected gifts for every occasion and every heart.
+    </p>
+
+    <div class="gift-container">
+
+        <div class="gift-card">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500"
+            alt="Birthday gifts">
+
+            <h3>Birthday Gifts</h3>
+            <p>Make birthdays unforgettable with beautiful surprises.</p>
+        </div>
+
+        <div class="gift-card">
+            <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=500"
+            alt="Teddy bear">
+
+            <h3>Teddy Bears</h3>
+            <p>Send warmth, comfort and happiness with every teddy.</p>
+        </div>
+
+        <div class="gift-card">
+            <img src="images/chocolate1.jpg.jpeg"
+            alt="Chocolate gifts">
+
+            <h3>Chocolate Hampers</h3>
+            <p>Sweeten someone's day with delightful treats.</p>
+        </div>
+
+        <div class="gift-card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500"
+            alt="Flower bouquet">
+
+            <h3>Flower Bouquets</h3>
+            <p>Say it beautifully with fresh and lovely flowers.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="special-section">
+
+    <h2>A Gift Is More Than Just a Present</h2>
+
+    <p>
+        It is a smile, a memory and a beautiful way to show someone
+        how much they mean to you. At The Gift Corner, every little
+        surprise is chosen to make special moments even more memorable.
+    </p>
+
+</section>
+
+<section class="explore-section">
+
+    <h2>Make Someone's Day Special!</h2>
+
+    <p>
+        Explore our collection and find the perfect surprise
+        for the people who matter most.
+    </p>
+
+    <a href="categories.html" class="explore-button">
+        DISCOVER OUR GIFTS
+    </a>
+
+</section>
+
+<footer>
+
+    <h2>The Gift Corner</h2>
+
+    <p>Beautiful Gifts • Thoughtful Surprises • Happy Memories</p>
+
+    <p>Thank you for making us part of your special moments.</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="categories.html">Collections</a>
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact</a>
+        <a href="reviews.html">Reviews</a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 The Gift Corner | All Rights Reserved
+    </div>
+
+</footer>
+
+</body>
+</html>

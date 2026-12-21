@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Special Offers - The Gift Corner</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #faf7ff;
+            color: #45334f;
+        }
+
+        .top-bar {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #eee4fa, #faf7ff);
+            text-align: center;
+            padding: 42px 15px 35px;
+        }
+
+        header h1 {
+            color: #39264f;
+            font-size: 38px;
+            margin: 0 0 12px;
+        }
+
+        header p {
+            color: #725b80;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background: #563c6b;
+            padding: 17px 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 13px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e9cf9d;
+        }
+
+        .container {
+            padding: 55px 25px;
+            text-align: center;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-tag {
+            color: #b18c53;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+            margin-bottom: 12px;
+        }
+
+        .container h2 {
+            color: #39264f;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            color: #786b80;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .offers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px 15px 25px;
+            border-radius: 15px;
+            border: 1px solid #eadff1;
+            box-shadow: 0 8px 25px rgba(57, 38, 79, 0.09);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 30px rgba(57, 38, 79, 0.16);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #563c6b;
+            font-size: 21px;
+            margin: 20px 0 12px;
+        }
+
+        .discount {
+            display: inline-block;
+            background: #eee4fa;
+            color: #563c6b;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 19px;
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        .old-price {
+            color: #999;
+            text-decoration: line-through;
+            font-family: Arial, sans-serif;
+            margin: 10px 0;
+        }
+
+        .new-price {
+            color: #a47b3d;
+            font-weight: bold;
+            font-size: 21px;
+            margin: 12px 0 18px;
+        }
+
+        .card button {
+            background: #563c6b;
+            color: white;
+            border: 1px solid #563c6b;
+            padding: 12px 22px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: #d1b57f;
+            border-color: #d1b57f;
+            color: #39264f;
+        }
+
+        .closing {
+            margin-top: 55px;
+            padding: 35px 20px;
+            background: linear-gradient(135deg, #eee4fa, #f8effb);
+            border-radius: 15px;
+        }
+
+        .closing h2 {
+            color: #39264f;
+            font-size: 27px;
+        }
+
+        .closing p {
+            color: #725b80;
+            font-family: Arial, sans-serif;
+        }
+
+        footer {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 23px;
+            margin-top: 35px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                padding: 35px 16px;
+            }
+
+            .container h2 {
+                font-size: 25px;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES
+    </div>
+
+    <header>
+        <h1>Special Offers</h1>
+        <p>Beautiful Gifts at Special Prices!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="birthday.html">Birthday Gifts</a>
+        <a href="categories.html">Categories</a>
+        <a href="offers.html">Offers</a>
+        <a href="cart.html">🛒 My Cart</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <p class="section-tag">A LITTLE SOMETHING SPECIAL</p>
+
+        <h2>Our Exclusive Deals</h2>
+
+        <p class="intro">
+            Discover beautiful gifts at special prices.
+            Enjoy wonderful savings and make every celebration memorable!
+        </p>
+
+        <div class="offers">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500"
+                     alt="Beautiful Gift Box">
+
+                <h3>Beautiful Gift Box</h3>
+
+                <p class="discount">20% OFF</p>
+
+                <p class="old-price">Rs. 2,500</p>
+
+                <p class="new-price">Rs. 2,000</p>
+
+                <button onclick="addToCart(
+                    'Beautiful Gift Box',
+                    2000,
+                    'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500'
+                )">
+                    Add to Cart 🛒
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="images/flower1.jpg.jpeg"
+                     alt="Flower Bouquet">
+
+                <h3>Flower Bouquet</h3>
+
+                <p class="discount">15% OFF</p>
+
+                <p class="old-price">Rs. 2,000</p>
+
+                <p class="new-price">Rs. 1,700</p>
+
+                <button onclick="addToCart(
+                    'Flower Bouquet',
+                    1700,
+                    'images/flower1.jpg.jpeg'
+                )">
+                    Add to Cart 🛒
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="images/chocolate1.jpg.jpeg"
+                     alt="Chocolate Hamper">
+
+                <h3>Chocolate Hamper</h3>
+
+                <p class="discount">10% OFF</p>
+
+                <p class="old-price">Rs. 1,500</p>
+
+                <p class="new-price">Rs. 1,350</p>
+
+                <button onclick="addToCart(
+                    'Chocolate Hamper',
+                    1350,
+                    'images/chocolate1.jpg.jpeg'
+                )">
+                    Add to Cart 🛒
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="closing">
+            <h2>Happiness Comes with Every Gift!</h2>
+            <p>Make someone's day unforgettable with a thoughtful surprise.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 The Gift Corner | All Rights Reserved</p>
+    </footer>
+
+    
+
+</body>
+</html>

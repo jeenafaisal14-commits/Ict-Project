@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - The Gift Corner</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #faf7ff;
+            color: #45334f;
+        }
+
+        .top-bar {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #eee4fa, #faf7ff);
+            text-align: center;
+            padding: 42px 15px 35px;
+        }
+
+        header h1 {
+            color: #39264f;
+            font-size: 38px;
+            margin: 0 0 12px;
+        }
+
+        header p {
+            color: #725b80;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background: #563c6b;
+            padding: 17px 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 13px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e9cf9d;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px 22px;
+            text-align: center;
+        }
+
+        .section-tag {
+            color: #b18c53;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+            margin-bottom: 12px;
+        }
+
+        .container > h2 {
+            color: #39264f;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            align-items: stretch;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #eadff1;
+            box-shadow: 0 8px 25px rgba(57, 38, 79, 0.09);
+        }
+
+        .card h2 {
+            color: #563c6b;
+            font-size: 25px;
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
+
+        .card > p {
+            color: #786b80;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .contact-detail {
+            background: #faf7ff;
+            border-left: 3px solid #d1b57f;
+            padding: 13px;
+            margin: 16px 0;
+            border-radius: 7px;
+            text-align: left;
+            font-family: Arial, sans-serif;
+            color: #563c6b;
+            font-size: 14px;
+            overflow-wrap: anywhere;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #dfd0e9;
+            border-radius: 9px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            background: #faf7ff;
+            color: #45334f;
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #9275aa;
+            box-shadow: 0 0 5px #e2d4ed;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            background: #563c6b;
+            color: white;
+            padding: 13px 28px;
+            border: 1px solid #563c6b;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #d1b57f;
+            border-color: #d1b57f;
+            color: #39264f;
+        }
+
+        .closing {
+            margin-top: 45px;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #eee4fa, #f8effb);
+            border-radius: 15px;
+        }
+
+        .closing h2 {
+            color: #39264f;
+            font-size: 27px;
+        }
+
+        .closing p {
+            color: #725b80;
+            font-family: Arial, sans-serif;
+        }
+
+        footer {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 23px;
+            margin-top: 35px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+
+            header h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                padding: 35px 15px;
+            }
+
+            .container > h2 {
+                font-size: 25px;
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 23px;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES
+    </div>
+
+    <header>
+        <h1>Contact Us</h1>
+        <p>We Would Love to Hear From You!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="birthday.html">Birthday Gifts</a>
+        <a href="categories.html">Categories</a>
+        <a href="offers.html">Offers</a>
+        <a href="cart.html">🛒 My Cart</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <p class="section-tag">LET'S CONNECT</p>
+
+        <h2>Get in Touch With Us</h2>
+
+        <div class="contact-layout">
+
+            <div class="card">
+
+                <h2>We Are Here for You</h2>
+
+                <p>
+                    Have questions or need help choosing a gift?
+                    We would love to hear from you!
+                    Your happiness is our priority.
+                </p>
+
+                <div class="contact-detail">
+                    📧 Email: thegiftcorner@example.com
+                </div>
+
+                <div class="contact-detail">
+                    📍 Location: Islamabad, Pakistan
+                </div>
+
+                <div class="contact-detail">
+                    🎁 We make every moment special!
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Share your thoughts or questions with us.
+                </p>
+
+                <form onsubmit="sendMessage(event)">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter Your Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter Your Email"
+                        required
+                    >
+
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write Your Message"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Send Message ✉️
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="closing">
+
+            <h2>Thank You for Visiting!</h2>
+
+            <p>
+                Every gift tells a story.
+                Let us help you create beautiful memories.
+            </p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 The Gift Corner | All Rights Reserved</p>
+    </footer>
+
+    
+
+</body>
+</html>

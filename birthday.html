@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Gifts | The Gift Corner</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #faf7ff;
+    color: #45334f;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: #39264f;
+    color: #f4dfb8;
+    text-align: center;
+    padding: 11px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(120deg, #eee4fa, #faf4ff, #e5d8f4);
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 2px solid #d1b57f;
+}
+
+header h1 {
+    color: #68447e;
+    font-size: 39px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #9273a1;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-top: 13px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #563c6b;
+    text-align: center;
+    padding: 17px 10px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 7px 11px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f1d39e;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #e9dcf4, #f8effb);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.small-title {
+    color: #a182ad;
+    letter-spacing: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+.hero h2 {
+    color: #634276;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #715f7a;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* DECORATION */
+
+.divider {
+    text-align: center;
+    color: #ad8bc0;
+    font-size: 25px;
+    padding: 25px;
+}
+
+/* PRODUCT SECTION */
+
+.container {
+    padding: 20px 25px 60px;
+    text-align: center;
+}
+
+.section-label {
+    color: #aa8a62;
+    font-family: Arial, sans-serif;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.container > h2 {
+    color: #654477;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.intro {
+    color: #806d86;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 38px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 27px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    padding: 13px 13px 23px;
+    border: 1px solid #e6d9ed;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(83,55,105,0.09);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(83,55,105,0.16);
+}
+
+.card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.card h3 {
+    color: #75518a;
+    font-size: 22px;
+    margin: 18px 0 10px;
+}
+
+.card p {
+    color: #74687a;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.price {
+    color: #987044 !important;
+    font-size: 18px !important;
+    font-weight: bold;
+    margin: 13px 0;
+}
+
+.card button {
+    background: #68477e;
+    color: white;
+    border: 1px solid #d1b57f;
+    padding: 12px 21px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #a182ad;
+}
+
+/* CLOSING BANNER */
+
+.closing {
+    background: linear-gradient(120deg, #654477, #8c6ca0);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.closing h2 {
+    color: #f5dfb3;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.closing p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #39264f;
+    color: #f4eaf9;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    color: #e9cf9d;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-line {
+    height: 1px;
+    max-width: 200px;
+    background: #9a80a7;
+    margin: 18px auto;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .container > h2 {
+        font-size: 27px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    ✧ THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES ✧
+</div>
+
+<header>
+    <h1>Birthday Gifts</h1>
+    <p>CELEBRATE EVERY BEAUTIFUL MOMENT</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="birthday.html">BIRTHDAY GIFTS</a>
+    <a href="categories.html">CATEGORIES</a>
+    <a href="offers.html">OFFERS</a>
+    <a href="cart.html">MY CART 🛒</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<section class="hero">
+    <div class="small-title">MAKE THEIR DAY UNFORGETTABLE</div>
+
+    <h2>Celebrate With Love & Happiness</h2>
+
+    <p>
+        Discover beautiful birthday surprises,
+        elegant gift boxes and lovely flowers.
+        Find the perfect way to make someone's
+        special day even more memorable.
+    </p>
+</section>
+
+<div class="divider">
+    ✧ ─────── ❀ ─────── ✧
+</div>
+
+<div class="container">
+
+    <div class="section-label">OUR SPECIAL SELECTION</div>
+
+    <h2>Special Birthday Collection</h2>
+
+    <p class="intro">
+        Beautiful surprises, thoughtfully selected for your loved ones.
+    </p>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500"
+            alt="Birthday Gift Box">
+
+            <h3>Gift Box</h3>
+
+            <p>A beautiful surprise gift.</p>
+
+            <p class="price">Rs. 2,500</p>
+
+            <button onclick="addToCart(
+                'Gift Box',
+                2500,
+                'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=500'
+            )">
+                Add to Cart 🛒
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500"
+            alt="Birthday Decorations">
+
+            <h3>Birthday Surprise</h3>
+
+            <p>Make birthdays memorable.</p>
+
+            <p class="price">Rs. 3,000</p>
+
+            <button onclick="addToCart(
+                'Birthday Surprise',
+                3000,
+                'https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500'
+            )">
+                Add to Cart 🛒
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500"
+            alt="Flower Bouquet">
+
+            <h3>Flower Bouquet</h3>
+
+            <p>Send love with beautiful flowers.</p>
+
+            <p class="price">Rs. 1,800</p>
+
+            <button onclick="addToCart(
+                'Flower Bouquet',
+                1800,
+                'https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500'
+            )">
+                Add to Cart 🛒
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<section class="closing">
+    <h2>Celebrate With Love!</h2>
+
+    <p>
+        Every birthday deserves a beautiful surprise
+        and a memory worth keeping.
+    </p>
+</section>
+
+<footer>
+    <h3>The Gift Corner</h3>
+
+    <p>Thoughtful Gifts • Beautiful Memories</p>
+
+    <div class="footer-line"></div>
+
+    <p>© 2026 The Gift Corner | All Rights Reserved</p>
+</footer>
+
+
+
+</body>
+</html>

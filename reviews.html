@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Reviews - The Gift Corner</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #faf7ff;
+            color: #45334f;
+        }
+
+        .top-bar {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 10px;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #eee4fa, #faf7ff);
+            text-align: center;
+            padding: 42px 15px 35px;
+        }
+
+        header h1 {
+            color: #39264f;
+            font-size: 38px;
+            margin: 0 0 12px;
+        }
+
+        header p {
+            color: #725b80;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background: #563c6b;
+            padding: 17px 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 13px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #e9cf9d;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        .section-tag {
+            color: #b18c53;
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: #39264f;
+            font-size: 29px;
+        }
+
+        .intro {
+            color: #786b80;
+            line-height: 1.8;
+            font-family: Arial, sans-serif;
+        }
+
+        .review-card {
+            background: white;
+            max-width: 620px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid #eadff1;
+            box-shadow: 0 8px 25px rgba(57, 38, 79, 0.09);
+        }
+
+        .review-card h3 {
+            color: #563c6b;
+            font-size: 23px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #dfd0e9;
+            border-radius: 9px;
+            background: #faf7ff;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #9275aa;
+        }
+
+        .stars {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .stars span {
+            font-size: 38px;
+            color: #d8c9e5;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .stars span.active {
+            color: #d1a84f;
+        }
+
+        .stars span:hover {
+            transform: scale(1.2);
+        }
+
+        button {
+            background: #563c6b;
+            color: white;
+            padding: 13px 28px;
+            border: 1px solid #563c6b;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d1b57f;
+            color: #39264f;
+            border-color: #d1b57f;
+        }
+
+        .submitted-review {
+            background: #fff;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 12px;
+            border-left: 4px solid #d1b57f;
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(57, 38, 79, 0.07);
+        }
+
+        .submitted-review h3 {
+            color: #563c6b;
+            margin-top: 0;
+        }
+
+        .review-stars {
+            color: #c99c3d;
+            font-size: 20px;
+        }
+
+        .review-text {
+            color: #786b80;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        #message {
+            color: #563c6b;
+            font-family: Arial, sans-serif;
+            margin-top: 15px;
+        }
+
+        .closing {
+            background: linear-gradient(135deg, #eee4fa, #f8effb);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        .closing p {
+            color: #725b80;
+        }
+
+        footer {
+            background: #39264f;
+            color: #f4dfb5;
+            text-align: center;
+            padding: 23px;
+            margin-top: 35px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            .review-card {
+                padding: 20px;
+            }
+
+            .stars span {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        THOUGHTFUL GIFTS • BEAUTIFUL MEMORIES
+    </div>
+
+    <header>
+        <h1>Customer Reviews</h1>
+        <p>Your Feedback Makes Us Better!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="birthday.html">Birthday Gifts</a>
+        <a href="categories.html">Categories</a>
+        <a href="offers.html">Offers</a>
+        <a href="cart.html">🛒 My Cart</a>
+        <a href="contact.html">Contact</a>
+        <a href="reviews.html">Reviews</a>
+    </nav>
+
+    <div class="container">
+
+        <p class="section-tag">YOUR OPINION MATTERS</p>
+
+        <h2>Rate Your Experience</h2>
+
+        <p class="intro">
+            We would love to know what you think about
+            The Gift Corner. Share your experience
+            and help us improve our website!
+        </p>
+
+        <div class="review-card">
+
+            <h3>Share Your Feedback</h3>
+
+            <form id="reviewForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Your Name"
+                    maxlength="50"
+                    required
+                >
+
+                <p>How would you rate our website?</p>
+
+                <div class="stars" id="stars">
+                    <span data-value="1">★</span>
+                    <span data-value="2">★</span>
+                    <span data-value="3">★</span>
+                    <span data-value="4">★</span>
+                    <span data-value="5">★</span>
+                </div>
+
+                <textarea
+                    id="feedback"
+                    rows="5"
+                    maxlength="500"
+                    placeholder="Write your feedback here..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit Review
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </div>
+
+        <h2>What Our Visitors Say</h2>
+
+        <div id="reviewsList"></div>
+
+        <div class="closing">
+            <h2>Thank You for Your Support!</h2>
+            <p>
+                Every opinion helps us make
+                The Gift Corner more special.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 The Gift Corner | All Rights Reserved</p>
+    </footer>
+
+    
+
+</body>
+</html>
